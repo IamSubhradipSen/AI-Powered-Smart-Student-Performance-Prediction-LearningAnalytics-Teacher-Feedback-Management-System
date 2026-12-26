@@ -1,0 +1,21 @@
+# environments and secrets
+.venv/
+venv/
+.env
+*.env
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local data produced at runtime
+data/backups/
+models/*.joblib
+*.log
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

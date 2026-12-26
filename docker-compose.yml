@@ -1,0 +1,27 @@
+# Run the whole project:   docker compose up --build        (then open http://localhost:8501)
+# Stop:                    Ctrl+C   (or: docker compose down)
+# Start from scratch:      docker compose down -v           (deletes the saved database and models)
+# Run the tests:           docker compose run --rm app python -m pytest -q
+services:
+  app:
+    build: .
+    image: smart-student-performance:latest
+    container_name: smart-student-performance
+    ports:
+      - "8501:8501"
+    environment:
+      # Optional AI settings - put them in a ".env" file next to this file (see .env.example). Empty = demo mode.
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      SPS_SESSION_TIMEOUT_MINUTES: ${SPS_SESSION_TIMEOUT_MINUTES:-30}
+    volumes:
+      - sps_data:/app/data        # database + backups survive restarts
+      - sps_models:/app/models    # trained ML models survive restarts
+    restart: unless-stopped
+
+volumes:
+  sps_data:
+  sps_models:

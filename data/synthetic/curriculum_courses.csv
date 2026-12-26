@@ -1,0 +1,153 @@
+course_code,title,category,course_type,ltpj,credits,semester_id,status
+BENG101N,Effective English Communication,BC,Lab,0-0-4-0,2.0,,non_graded
+BCSE202L,Data Structures and Algorithms,DC,Theory,3-0-0-0,3.0,3.0,planned
+BCSE202P,Data Structures and Algorithms Lab,DC,Lab,0-0-2-0,1.0,3.0,planned
+BCSE203E,Web Programming,DC,Embedded,1-0-4-0,3.0,4.0,planned
+BCSE204L,Design and Analysis of Algorithms,DC,Theory,3-0-0-0,3.0,4.0,planned
+BCSE204P,Design and Analysis of Algorithms Lab,DC,Lab,0-0-2-0,1.0,4.0,planned
+BCSE205L,Computer Architecture and Organization,DC,Theory,3-0-0-0,3.0,3.0,planned
+BCSE301L,Software Engineering,DC,Theory,3-0-0-0,3.0,5.0,planned
+BCSE301P,Software Engineering Lab,DC,Lab,0-0-2-0,1.0,5.0,planned
+BCSE302L,Database Systems,DC,Theory,3-0-0-0,3.0,4.0,planned
+BCSE302P,Database Systems Lab,DC,Lab,0-0-2-0,1.0,4.0,planned
+BCSE303L,Operating Systems,DC,Theory,3-0-0-0,3.0,5.0,planned
+BCSE303P,Operating Systems Lab,DC,Lab,0-0-2-0,1.0,5.0,planned
+BCSE304L,Theory of Computation,DC,Theory,3-0-0-0,3.0,5.0,planned
+BCSE305L,Embedded Systems,DC,Theory,3-0-0-0,3.0,6.0,planned
+BCSE306L,Artificial Intelligence,DC,Theory,3-0-0-0,3.0,6.0,planned
+BCSE307L,Compiler Design,DC,Theory,3-0-0-0,3.0,7.0,planned
+BCSE307P,Compiler Design Lab,DC,Lab,0-0-2-0,1.0,7.0,planned
+BCSE308L,Computer Networks,DC,Theory,3-0-0-0,3.0,6.0,planned
+BCSE308P,Computer Networks Lab,DC,Lab,0-0-2-0,1.0,6.0,planned
+BCSE309L,Cryptography and Network Security,DC,Theory,3-0-0-0,3.0,8.0,planned
+BCSE309P,Cryptography and Network Security Lab,DC,Lab,0-0-2-0,1.0,8.0,planned
+BECE102L,Digital Systems Design,DLES,Theory,3-0-0-0,3.0,2.0,planned
+BECE102P,Digital Systems Design Lab,DLES,Lab,0-0-2-0,1.0,2.0,planned
+BECE204L,Microprocessors and Microcontrollers,DLES,Theory,3-0-0-0,3.0,3.0,planned
+BECE204P,Microprocessors and Microcontrollers Lab,DLES,Lab,0-0-2-0,1.0,3.0,planned
+BMAT205L,Discrete Mathematics and Graph Theory,DLES,Theory,3-1-0-0,4.0,3.0,planned
+BCHY101L,Engineering Chemistry,FC,Theory,3-0-0-0,3.0,2.0,planned
+BCHY101P,Engineering Chemistry Lab,FC,Lab,0-0-2-0,1.0,2.0,planned
+BCSE101E,Computer Programming: Python,FC,Embedded,1-0-4-0,3.0,1.0,planned
+BCSE102L,Structured and Object-Oriented Programming,FC,Theory,2-0-0-0,2.0,2.0,planned
+BCSE102P,Structured and Object-Oriented Programming Lab,FC,Lab,0-0-4-0,2.0,2.0,planned
+BCSE103E,Computer Programming: Java,FC,Embedded,1-0-4-0,3.0,2.0,planned
+BEEE102L,Basic Electrical and Electronics Engineering,FC,Theory,3-0-0-0,3.0,1.0,planned
+BEEE102P,Basic Electrical and Electronics Engineering Lab,FC,Lab,0-0-2-0,1.0,1.0,planned
+BENG101L,Technical English Communication,FC,Theory,2-0-0-0,2.0,1.0,planned
+BENG101P,Technical English Communication Lab,FC,Lab,0-0-2-0,1.0,1.0,planned
+BENG102P,Technical Report Writing,FC,Lab,0-0-2-0,1.0,2.0,planned
+BFLE200L,B.Tech. Foreign Language (basket),FC,Basket,0-0-0-0,2.0,4.0,planned
+BHSM200L,B.Tech. HSM Elective (basket),FC,Basket,0-0-0-0,3.0,5.0,planned
+BMAT101L,Calculus,FC,Theory,3-0-0-0,3.0,1.0,planned
+BMAT101P,Calculus Lab,FC,Lab,0-0-2-0,1.0,1.0,planned
+BMAT102L,Differential Equations and Transforms,FC,Theory,3-1-0-0,4.0,2.0,planned
+BMAT201L,Complex Variables and Linear Algebra,FC,Theory,3-1-0-0,4.0,3.0,planned
+BMAT202L,Probability and Statistics,FC,Theory,3-0-0-0,3.0,4.0,planned
+BMAT202P,Probability and Statistics Lab,FC,Lab,0-0-2-0,1.0,4.0,planned
+BPHY101L,Engineering Physics,FC,Theory,3-0-0-0,3.0,1.0,planned
+BPHY101P,Engineering Physics Lab,FC,Lab,0-0-2-0,1.0,1.0,planned
+BSTS101P,Quantitative Skills Practice I,FC,Soft skill,0-0-3-0,1.5,1.0,planned
+BSTS102P,Quantitative Skills Practice II,FC,Soft skill,0-0-3-0,1.5,2.0,planned
+BSTS201P,Qualitative Skills Practice I,FC,Soft skill,0-0-3-0,1.5,3.0,planned
+BSTS202P,Qualitative Skills Practice II,FC,Soft skill,0-0-3-0,1.5,4.0,planned
+BCHY102N,Environmental Sciences,NGCR,Online,0-0-0-0,2.0,,non_graded
+BCSE101N,Introduction to Engineering,NGCR,Project,0-0-0-0,1.0,,non_graded
+BEXC100N,Extracurricular Activities / Co-Curricular Activities - B.Tech. Programmes,NGCR,Basket,0-0-0-0,2.0,,non_graded
+BHUM101N,Ethics and Values,NGCR,Online,0-0-0-0,2.0,,non_graded
+BSSC101N,Essence of Traditional Knowledge,NGCR,Online,0-0-0-0,2.0,,non_graded
+BSSC102N,Indian Constitution,NGCR,Online,0-0-0-0,2.0,,non_graded
+BCSE355L,Cloud Architecture Design,OE,Theory,3-0-0-0,3.0,7.0,planned
+BCSE391J,Technical Answers to Real Problems Project,OE,Project,0-0-0-0,3.0,,elective_pool
+BCSE392J,Design Project,OE,Project,0-0-0-0,3.0,,elective_pool
+BCSE393J,Laboratory Project,OE,Project,0-0-0-0,3.0,,elective_pool
+BCSE394J,Product Development Project,OE,Project,0-0-0-0,3.0,,elective_pool
+BCSE396J,Reading Course,OE,Project,0-0-0-0,3.0,,elective_pool
+BCSE397J,Special Project,OE,Project,0-0-0-0,3.0,,elective_pool
+BCSE398J,Simulation Project,OE,Project,0-0-0-0,3.0,,elective_pool
+BHUM201L,Mass Communication,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM202L,Rural Development,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM203L,Introduction to Psychology,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM204L,Industrial Psychology,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM205L,Development Economics,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM206L,International Economics,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM207L,Engineering Economics,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM208L,Economics of Strategy,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM209L,Game Theory,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM210E,Econometrics,OE,Embedded,2-0-2-0,3.0,,elective_pool
+BHUM211L,Behavioral Economics,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM212L,Mathematics for Economic Analysis,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM213L,Corporate Social Responsibility,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM214L,Political Science,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM215L,International Relations,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM216L,Indian Culture and Heritage,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM217L,Contemporary India,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM218L,Financial Management,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM219L,Principles of Accounting,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM220L,Financial Markets and Institutions,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM221L,"Economics of Money, Banking and Financial Markets",OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM222L,Security Analysis and Portfolio Management,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM223L,"Options, Futures and other Derivatives",OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM224L,Fixed Income Securities,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM225L,Personal Finance,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM226L,Corporate Finance,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM227L,Financial Statement Analysis,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM228L,Cost and Management Accounting,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM229L,"Mind, Embodiment and Technology",OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM230L,Health Humanities in Biotechnological Era,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM231L,Reproductive Choices for a Sustainable Society,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM232L,Introduction to Sustainable Aging,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM233L,Environmental Psychology,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM234L,Indian Psychology,OE,Theory,3-0-0-0,3.0,,elective_pool
+BHUM235E,Psychology of Wellness,OE,Embedded,2-0-2-0,3.0,,elective_pool
+BMGT108L,Entrepreneurship,OE,Theory,3-0-0-0,3.0,8.0,planned
+BSTS301P,Advanced Competitive Coding - I,OE,Soft skill,0-0-3-0,1.5,,elective_pool
+BSTS302P,Advanced Competitive Coding - II,OE,Soft skill,0-0-3-0,1.5,,elective_pool
+CFOC003M,Strategy And Technology: A Practical Primer,OE,Online,0-0-0-0,4.0,,elective_pool
+CFOC122M,Educational Leadership,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC191M,Forests and their Management,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC223M,Privacy and Security in Online Social Media,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC306M,Social Networks,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC384M,Entrepreneurship Essentials,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC406M,Human Behaviour,OE,Online,0-0-0-0,2.0,,elective_pool
+CFOC543M,International Business,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC570M,Public Speaking,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC575M,Wildlife Ecology,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC612M,Business Fundamentals for Entrepreneurs,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC631M,Conservation Geography,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC633M,Environment and Development,OE,Online,0-0-0-0,4.0,,elective_pool
+CFOC642M,Conservation Economics,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC651M,"Psychology of Stress, Health and Well-being",OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC692M,Education for Sustainable Development,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC721M,AI in Human Resource Management,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC727M,Introduction to Large Language Models (LLMs),OE,Online,0-0-0-0,3.0,7.0,planned
+CFOC757M,Mental Health and Wellbeing,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC811M,Introduction to Launch Vehicle Analysis and Design,OE,Online,0-0-0-0,2.0,,elective_pool
+CFOC816M,Drone Surveying,OE,Online,0-0-0-0,1.0,,elective_pool
+CFOC819M,Quantum Computing: Algorithms and Limitations Through the Query Model,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC822M,Games and Information,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC833M,Foundations of Accounting and Finance,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC837M,Public Organization and Management,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC854M,Human Computer Interaction,OE,Online,0-0-0-0,3.0,,elective_pool
+CFOC917M,Biodiversity for Sustainability,OE,Online,0-0-0-0,4.0,,elective_pool
+BCSE399J,Summer Industrial Internship,PI,Project,0-0-0-0,1.0,7.0,planned
+BCSE497J,Project - I,PI,Project,0-0-0-0,3.0,7.0,planned
+BCSE498J,Project - II / Internship,PI,Project,0-0-0-0,5.0,8.0,planned
+BCSE499J,One Semester Internship,PI,Project,0-0-0-0,14.0,,elective_pool
+BCSE206L,Foundations of Data Science,SPE,Theory,3-0-0-0,3.0,4.0,planned
+BCSE207L,Programming for Data Science,SPE,Theory,2-0-0-0,2.0,5.0,planned
+BCSE207P,Programming for Data Science Lab,SPE,Lab,0-0-2-0,1.0,5.0,planned
+BCSE208L,Data Mining,SPE,Theory,2-0-0-0,2.0,6.0,planned
+BCSE208P,Data Mining Lab,SPE,Lab,0-0-2-0,1.0,6.0,planned
+BCSE209L,Machine Learning,SPE,Theory,3-0-0-0,3.0,5.0,planned
+BCSE209P,Machine Learning Lab,SPE,Lab,0-0-2-0,1.0,5.0,planned
+BCSE331L,Exploratory Data Analysis,SPE,Theory,2-0-0-0,2.0,6.0,planned
+BCSE331P,Exploratory Data Analysis Lab,SPE,Lab,0-0-2-0,1.0,,elective_pool
+BCSE332L,Deep Learning,SPE,Theory,3-0-0-0,3.0,6.0,planned
+BCSE332P,Deep Learning Lab,SPE,Lab,0-0-2-0,1.0,6.0,planned
+BCSE333L,Statistical Inference,SPE,Theory,2-0-0-0,2.0,7.0,planned
+BCSE333P,Statistical Inference Lab,SPE,Lab,0-0-2-0,1.0,,elective_pool
+BCSE334L,Predictive Analytics,SPE,Theory,3-0-0-0,3.0,,elective_pool
+BCSE335L,Healthcare Data Analytics,SPE,Theory,3-0-0-0,3.0,,elective_pool
+BCSE336L,Financial Data Analytics,SPE,Theory,2-0-0-0,2.0,,elective_pool
+BCSE336P,Financial Data Analytics Lab,SPE,Lab,0-0-2-0,1.0,,elective_pool

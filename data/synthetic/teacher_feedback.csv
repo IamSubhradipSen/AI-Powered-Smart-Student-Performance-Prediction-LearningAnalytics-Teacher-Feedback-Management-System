@@ -1,0 +1,175 @@
+feedback_id,student_id,teacher_id,subject_code,semester_id,created_at,comment,observations
+1,STU0001,TCH009,BCSE304L,5,2026-02-02T11:05:00,Positive classroom observation recorded.,Consistent academic effort
+2,STU0002,TCH001,BEEE102P,1,2024-02-04T16:34:00,Positive classroom observation recorded.,Actively participating; Showing improvement
+3,STU0003,TCH003,BCSE204L,4,2025-08-09T13:24:00,,Showing improvement
+4,STU0004,TCH005,BCSE309P,8,2026-08-24T14:57:00,Positive classroom observation recorded.,Consistently submitting assignments; Showing improvement
+5,STU0005,TCH003,BCSE303P,5,2026-06-17T12:11:00,Positive classroom observation recorded.,Consistent academic effort
+6,STU0005,TCH004,BCSE208L,6,2026-08-11T10:59:00,,Consistently submitting assignments; Good classroom participation
+7,STU0007,TCH006,BSTS101P,1,2024-05-02T14:32:00,Follow-up suggested.,Eating in class; Needs improvement in class participation
+8,STU0007,TCH006,BENG101L,1,2024-03-14T09:08:00,Please discuss this observation with the student.,Needs improvement in class participation
+9,STU0007,TCH010,CFOC727M,7,2026-08-18T09:12:00,Keep up the good work.,Actively participating
+10,STU0009,TCH007,BECE204P,3,2025-02-12T11:36:00,,Consistent academic effort
+11,STU0009,TCH009,BCSE208L,6,2026-10-10T10:46:00,Positive classroom observation recorded.,Consistent academic effort
+12,STU0010,TCH009,BCSE308P,6,2026-11-07T11:28:00,Please discuss this observation with the student.,Using phone during class tests
+13,STU0010,TCH006,BCSE101E,1,2024-02-19T15:47:00,Follow-up suggested.,Using phone during class tests
+14,STU0010,TCH006,BSTS101P,1,2024-04-17T12:26:00,,Sleeping in class
+15,STU0010,TCH008,BCSE303P,5,2026-05-27T14:45:00,Positive classroom observation recorded.,Actively participating; Consistent academic effort
+16,STU0011,TCH007,BSTS102P,2,2024-10-02T13:09:00,Observed in several sessions.,Coming late to class; Using phone during class tests
+17,STU0011,TCH009,BCSE209P,5,2026-02-01T15:24:00,Follow-up suggested.,Always coming late
+18,STU0011,TCH009,BHSM200L,5,2026-05-25T11:04:00,,Sleeping in class; Using phone in class
+19,STU0011,TCH006,BSTS101P,1,2024-04-25T12:14:00,Please discuss this observation with the student.,Sleeping in class; Talking during class
+20,STU0011,TCH008,BCSE206L,4,2025-11-25T14:56:00,Keep up the good work.,Good classroom participation
+21,STU0012,TCH010,BCSE497J,7,2026-11-08T12:49:00,Please discuss this observation with the student.,Always coming late
+22,STU0015,TCH006,BSTS101P,1,2024-04-24T10:57:00,Keep up the good work.,Consistently submitting assignments; Good classroom participation
+23,STU0016,TCH003,BMAT202P,4,2025-10-31T13:27:00,Please discuss this observation with the student.,Sleeping in class
+24,STU0016,TCH002,BENG102P,2,2024-10-11T15:49:00,Please discuss this observation with the student.,Using phone in class
+25,STU0016,TCH003,BCSE303P,5,2026-03-02T13:54:00,Please discuss this observation with the student.,Needs improvement in class participation; Always coming late
+26,STU0018,TCH005,BMGT108L,8,2026-12-03T13:38:00,Observed in several sessions.,Coming late to class; Talking during class
+27,STU0019,TCH006,BCSE101E,1,2024-04-21T13:28:00,Please discuss this observation with the student.,Coming late to class; Using phone in class
+28,STU0019,TCH006,BCHY101P,2,2024-09-26T11:06:00,Please discuss this observation with the student.,Needs improvement in class participation
+29,STU0020,TCH009,BCSE209P,5,2026-04-12T11:26:00,Follow-up suggested.,Coming late to class; Using phone in class
+30,STU0020,TCH009,BCSE301P,5,2026-04-03T11:32:00,,Talking during class
+31,STU0021,TCH008,BMAT202P,4,2025-09-01T15:50:00,Positive classroom observation recorded.,Consistent academic effort
+32,STU0022,TCH010,BCSE307P,7,2026-08-28T13:29:00,Noted improvement this month.,Actively participating; Consistent academic effort
+33,STU0022,TCH007,BECE102P,2,2024-09-28T09:02:00,Noted improvement this month.,Consistent academic effort
+34,STU0024,TCH006,BCSE102L,2,2024-08-03T15:57:00,Noted improvement this month.,Actively participating; Good classroom participation
+35,STU0027,TCH006,BMAT102L,2,2024-11-20T16:49:00,,Talking during class
+36,STU0027,TCH007,BECE102L,2,2024-09-01T11:56:00,,Talking during class; Eating in class
+37,STU0027,TCH006,BCSE101E,1,2024-02-15T13:17:00,,Using phone in class; Using phone during class tests
+38,STU0028,TCH003,BCSE302L,4,2025-10-11T14:29:00,,Showing improvement
+39,STU0028,TCH002,BCSE102P,2,2024-08-11T14:13:00,Noted improvement this month.,Consistently submitting assignments
+40,STU0028,TCH001,BPHY101P,1,2024-03-24T12:50:00,Positive classroom observation recorded.,Actively participating; Good classroom participation
+41,STU0029,TCH010,BCSE497J,7,2026-12-02T13:31:00,,Coming late to class; Using phone during class tests
+42,STU0029,TCH006,BPHY101L,1,2024-04-12T13:37:00,Please discuss this observation with the student.,Using phone in class; Eating in class
+43,STU0029,TCH008,BCSE204P,4,2025-08-02T14:34:00,Observed in several sessions.,Using phone during class tests; Always coming late
+44,STU0029,TCH009,BCSE207L,5,2026-03-19T13:13:00,Noted improvement this month.,Consistently submitting assignments
+45,STU0030,TCH010,BCSE498J,8,2026-10-10T15:33:00,,Actively participating
+46,STU0031,TCH003,BCSE206L,4,2025-09-01T16:54:00,Please discuss this observation with the student.,Using phone during class tests
+47,STU0031,TCH004,BCSE332P,6,2026-12-04T10:31:00,Observed in several sessions.,Needs improvement in class participation; Always coming late
+48,STU0032,TCH007,BCSE103E,2,2024-10-17T15:06:00,,Consistently submitting assignments; Showing improvement
+49,STU0032,TCH010,BCSE309P,8,2026-08-26T14:12:00,Noted improvement this month.,Actively participating
+50,STU0032,TCH007,BSTS102P,2,2024-09-13T16:17:00,Keep up the good work.,Showing improvement
+51,STU0035,TCH004,BCSE308P,6,2026-08-30T16:10:00,Observed in several sessions.,Talking during class; Using phone during class tests
+52,STU0036,TCH004,BCSE332L,6,2026-10-17T08:25:00,,Good classroom participation
+53,STU0036,TCH005,CFOC727M,7,2026-12-03T12:02:00,,Consistent academic effort
+54,STU0036,TCH003,BMAT202L,4,2025-12-12T09:35:00,Keep up the good work.,Good classroom participation
+55,STU0037,TCH003,BCSE204P,4,2025-11-28T11:02:00,,Showing improvement; Consistent academic effort
+56,STU0037,TCH005,BCSE309L,8,2026-09-26T08:48:00,Noted improvement this month.,Actively participating; Showing improvement
+57,STU0037,TCH005,BCSE399J,7,2026-12-05T13:05:00,Noted improvement this month.,Actively participating; Good classroom participation
+58,STU0038,TCH007,BENG102P,2,2024-10-05T14:43:00,Keep up the good work.,Good classroom participation
+59,STU0038,TCH008,BCSE302P,4,2025-09-24T15:09:00,Positive classroom observation recorded.,Showing improvement
+60,STU0038,TCH010,BCSE498J,8,2026-09-10T15:41:00,Keep up the good work.,Consistent academic effort
+61,STU0039,TCH005,BCSE333L,7,2026-09-28T16:07:00,Noted improvement this month.,Actively participating; Consistent academic effort
+62,STU0039,TCH005,CFOC727M,7,2026-10-11T09:17:00,Noted improvement this month.,Consistent academic effort
+63,STU0039,TCH004,BCSE209L,5,2026-03-09T09:29:00,Noted improvement this month.,Actively participating; Showing improvement
+64,STU0040,TCH006,BENG101L,1,2024-06-19T12:19:00,Noted improvement this month.,Good classroom participation; Consistent academic effort
+65,STU0041,TCH010,BMGT108L,8,2026-11-23T10:44:00,Observed in several sessions.,Using phone during class tests
+66,STU0041,TCH010,BMGT108L,8,2026-11-23T14:28:00,Observed in several sessions.,Sleeping in class; Eating in class
+67,STU0041,TCH009,BHSM200L,5,2026-03-23T08:24:00,,Using phone in class; Always coming late
+68,STU0041,TCH008,BCSE302P,4,2025-11-28T10:30:00,Noted improvement this month.,Good classroom participation
+69,STU0045,TCH001,BCHY101L,2,2024-12-08T11:01:00,Follow-up suggested.,Eating in class; Using phone during class tests
+70,STU0045,TCH002,BECE204P,3,2025-04-17T13:43:00,Observed in several sessions.,Coming late to class
+71,STU0045,TCH005,BCSE307L,7,2026-11-19T14:02:00,Positive classroom observation recorded.,Consistently submitting assignments
+72,STU0046,TCH005,CFOC727M,7,2026-10-16T15:30:00,Positive classroom observation recorded.,Actively participating
+73,STU0046,TCH003,BMAT202P,4,2025-10-28T14:26:00,,Actively participating; Showing improvement
+74,STU0046,TCH005,BCSE309L,8,2026-12-15T12:41:00,Positive classroom observation recorded.,Good classroom participation; Consistent academic effort
+75,STU0047,TCH010,BCSE331L,6,2026-09-20T11:02:00,,Actively participating
+76,STU0047,TCH009,BCSE209L,5,2026-02-28T08:57:00,,Good classroom participation; Consistent academic effort
+77,STU0048,TCH003,BCSE302L,4,2025-12-19T14:05:00,Observed in several sessions.,Coming late to class; Needs improvement in class participation
+78,STU0048,TCH004,BCSE207L,5,2026-03-01T14:08:00,,Coming late to class; Always coming late
+79,STU0048,TCH002,BMAT205L,3,2025-05-08T09:06:00,Follow-up suggested.,Coming late to class; Using phone during class tests
+80,STU0048,TCH001,BMAT101P,1,2024-04-02T12:53:00,,Showing improvement; Consistent academic effort
+81,STU0049,TCH001,BMAT101P,1,2024-03-05T11:43:00,Please discuss this observation with the student.,Needs improvement in class participation; Always coming late
+82,STU0049,TCH005,BMGT108L,8,2026-10-14T11:53:00,,Sleeping in class; Eating in class
+83,STU0049,TCH005,BCSE497J,7,2026-10-06T09:41:00,,Using phone during class tests; Always coming late
+84,STU0049,TCH001,BCHY101P,2,2024-11-02T12:20:00,,Always coming late
+85,STU0050,TCH004,BCSE308L,6,2026-11-21T16:11:00,Noted improvement this month.,Consistent academic effort
+86,STU0051,TCH006,BENG101P,1,2024-02-26T10:12:00,Noted improvement this month.,Showing improvement
+87,STU0051,TCH008,BCSE204L,4,2025-08-29T08:03:00,Positive classroom observation recorded.,Actively participating; Consistently submitting assignments
+88,STU0052,TCH005,BCSE309L,8,2026-10-28T09:18:00,Observed in several sessions.,Using phone during class tests; Needs improvement in class participation
+89,STU0052,TCH003,BCSE303L,5,2026-03-14T14:04:00,Please discuss this observation with the student.,Eating in class
+90,STU0052,TCH004,BCSE209P,5,2026-05-12T10:11:00,Observed in several sessions.,Using phone during class tests; Always coming late
+91,STU0052,TCH002,BCSE102P,2,2024-10-13T12:24:00,Observed in several sessions.,Using phone during class tests
+92,STU0053,TCH009,BHSM200L,5,2026-05-30T16:37:00,Noted improvement this month.,Showing improvement; Good classroom participation
+93,STU0054,TCH006,BMAT102L,2,2024-10-07T14:35:00,Noted improvement this month.,Actively participating; Consistently submitting assignments
+94,STU0055,TCH004,BCSE209P,5,2026-02-01T14:48:00,Keep up the good work.,Showing improvement; Good classroom participation
+95,STU0055,TCH005,BCSE498J,8,2026-11-20T14:28:00,,Actively participating
+96,STU0055,TCH005,BCSE331L,6,2026-12-09T13:47:00,,Good classroom participation; Consistent academic effort
+97,STU0058,TCH001,BENG101P,1,2024-03-17T13:37:00,,Using phone in class; Using phone during class tests
+98,STU0058,TCH003,BCSE204P,4,2025-12-10T12:25:00,Please discuss this observation with the student.,Using phone in class
+99,STU0058,TCH003,BCSE204L,4,2025-08-04T12:45:00,Please discuss this observation with the student.,Coming late to class
+100,STU0058,TCH001,BEEE102L,1,2024-02-02T13:26:00,Observed in several sessions.,Using phone in class; Talking during class
+101,STU0058,TCH001,BCHY101P,2,2024-11-02T10:38:00,,Consistently submitting assignments
+102,STU0059,TCH005,BCSE305L,6,2026-08-27T14:10:00,Noted improvement this month.,Actively participating; Good classroom participation
+103,STU0060,TCH003,BFLE200L,4,2025-12-01T13:14:00,,Sleeping in class
+104,STU0060,TCH001,BCHY101L,2,2024-12-10T12:50:00,Observed in several sessions.,Sleeping in class; Always coming late
+105,STU0060,TCH004,BCSE332P,6,2026-08-24T14:30:00,Please discuss this observation with the student.,Sleeping in class; Using phone during class tests
+106,STU0060,TCH002,BSTS201P,3,2025-04-20T11:31:00,Noted improvement this month.,Actively participating; Good classroom participation
+107,STU0061,TCH005,BCSE355L,7,2026-11-23T08:21:00,,Needs improvement in class participation
+108,STU0061,TCH003,BMAT202P,4,2025-12-06T16:14:00,,Talking during class
+109,STU0061,TCH003,BCSE204P,4,2025-08-09T14:49:00,,Coming late to class; Using phone in class
+110,STU0061,TCH004,BCSE332L,6,2026-10-14T12:30:00,Follow-up suggested.,Talking during class
+111,STU0061,TCH003,BSTS202P,4,2025-11-18T16:00:00,Positive classroom observation recorded.,Actively participating; Good classroom participation
+112,STU0062,TCH001,BMAT101P,1,2024-03-30T08:20:00,Keep up the good work.,Consistently submitting assignments; Showing improvement
+113,STU0063,TCH002,BECE102P,2,2024-11-02T11:00:00,Keep up the good work.,Actively participating
+114,STU0063,TCH005,BCSE307L,7,2026-10-18T13:37:00,,Consistently submitting assignments; Showing improvement
+115,STU0064,TCH006,BPHY101P,1,2024-02-24T08:33:00,Observed in several sessions.,Coming late to class; Always coming late
+116,STU0064,TCH006,BCHY101L,2,2024-11-24T14:34:00,,Sleeping in class; Talking during class
+117,STU0064,TCH010,BCSE309P,8,2026-09-27T09:42:00,Please discuss this observation with the student.,Needs improvement in class participation
+118,STU0064,TCH007,BENG102P,2,2024-12-04T13:17:00,Follow-up suggested.,Eating in class; Needs improvement in class participation
+119,STU0065,TCH003,BMAT202P,4,2025-10-25T14:40:00,,Actively participating
+120,STU0068,TCH008,BCSE303L,5,2026-06-02T10:51:00,Keep up the good work.,Showing improvement
+121,STU0069,TCH009,BCSE308L,6,2026-08-31T14:06:00,Keep up the good work.,Consistent academic effort
+122,STU0071,TCH009,BCSE207P,5,2026-03-23T09:25:00,Follow-up suggested.,Using phone in class
+123,STU0071,TCH006,BENG101L,1,2024-06-07T12:48:00,Observed in several sessions.,Using phone in class; Needs improvement in class participation
+124,STU0071,TCH008,BMAT202L,4,2025-08-27T11:53:00,,Talking during class
+125,STU0071,TCH007,BECE204L,3,2025-02-23T11:01:00,Follow-up suggested.,Talking during class; Using phone during class tests
+126,STU0071,TCH010,BMGT108L,8,2026-09-13T16:32:00,Positive classroom observation recorded.,Actively participating
+127,STU0072,TCH003,BCSE206L,4,2025-12-04T09:17:00,Positive classroom observation recorded.,Showing improvement; Good classroom participation
+128,STU0075,TCH001,BENG101L,1,2024-05-28T11:51:00,Noted improvement this month.,Good classroom participation; Consistent academic effort
+129,STU0076,TCH003,BFLE200L,4,2025-10-07T13:06:00,,Consistently submitting assignments; Showing improvement
+130,STU0077,TCH005,BMGT108L,8,2026-11-19T08:17:00,Noted improvement this month.,Good classroom participation
+131,STU0078,TCH004,BCSE332P,6,2026-10-15T10:27:00,Please discuss this observation with the student.,Coming late to class; Using phone during class tests
+132,STU0078,TCH003,BCSE303L,5,2026-05-02T13:11:00,Please discuss this observation with the student.,Using phone during class tests
+133,STU0078,TCH003,BCSE303L,5,2026-05-19T12:32:00,Follow-up suggested.,Sleeping in class
+134,STU0078,TCH003,BCSE204L,4,2025-11-19T09:11:00,Positive classroom observation recorded.,Consistently submitting assignments; Good classroom participation
+135,STU0079,TCH007,BCSE202L,3,2025-04-19T13:20:00,,Actively participating
+136,STU0079,TCH006,BMAT101P,1,2024-02-12T15:56:00,Noted improvement this month.,Consistently submitting assignments; Good classroom participation
+137,STU0079,TCH006,BPHY101P,1,2024-05-01T13:59:00,Keep up the good work.,Consistently submitting assignments; Good classroom participation
+138,STU0080,TCH002,BCSE202P,3,2025-05-10T08:24:00,Please discuss this observation with the student.,Using phone during class tests; Needs improvement in class participation
+139,STU0080,TCH001,BCSE101E,1,2024-06-01T12:34:00,Please discuss this observation with the student.,Sleeping in class
+140,STU0080,TCH004,BCSE207L,5,2026-05-13T16:28:00,Observed in several sessions.,Using phone during class tests; Needs improvement in class participation
+141,STU0080,TCH001,BMAT101L,1,2024-06-03T13:57:00,Follow-up suggested.,Sleeping in class; Eating in class
+142,STU0081,TCH004,BCSE209L,5,2026-05-26T12:16:00,Please discuss this observation with the student.,Sleeping in class
+143,STU0081,TCH002,BECE204P,3,2025-03-01T11:59:00,Follow-up suggested.,Using phone during class tests
+144,STU0081,TCH003,BCSE302P,4,2025-09-14T10:12:00,Positive classroom observation recorded.,Showing improvement
+145,STU0082,TCH006,BMAT101L,1,2024-02-05T13:28:00,Observed in several sessions.,Using phone in class
+146,STU0082,TCH009,BCSE308P,6,2026-11-21T16:41:00,,Sleeping in class; Talking during class
+147,STU0082,TCH010,CFOC727M,7,2026-11-11T13:47:00,Observed in several sessions.,Coming late to class; Always coming late
+148,STU0082,TCH010,BCSE331L,6,2026-11-26T08:24:00,,Eating in class; Using phone during class tests
+149,STU0082,TCH009,BCSE332P,6,2026-08-27T10:56:00,,Actively participating
+150,STU0083,TCH010,CFOC727M,7,2026-08-20T09:08:00,Positive classroom observation recorded.,Good classroom participation
+151,STU0084,TCH007,BCSE202L,3,2025-05-03T16:00:00,Follow-up suggested.,Sleeping in class; Talking during class
+152,STU0085,TCH001,BCHY101P,2,2024-11-19T10:23:00,Keep up the good work.,Consistent academic effort
+153,STU0085,TCH005,BCSE498J,8,2026-11-26T11:54:00,Noted improvement this month.,Actively participating
+154,STU0085,TCH002,BCSE205L,3,2025-04-21T14:19:00,,Good classroom participation; Consistent academic effort
+155,STU0086,TCH004,BCSE209P,5,2026-03-10T16:09:00,,Consistent academic effort
+156,STU0087,TCH002,BMAT201L,3,2025-04-27T13:23:00,Keep up the good work.,Consistently submitting assignments
+157,STU0088,TCH001,BPHY101L,1,2024-04-04T16:21:00,,Showing improvement
+158,STU0088,TCH005,BCSE498J,8,2026-08-18T11:14:00,Positive classroom observation recorded.,Consistently submitting assignments; Consistent academic effort
+159,STU0092,TCH007,BMAT201L,3,2025-05-11T14:18:00,,Actively participating; Showing improvement
+160,STU0092,TCH006,BCHY101P,2,2024-09-28T10:17:00,Keep up the good work.,Showing improvement
+161,STU0092,TCH006,BMAT102L,2,2024-08-10T10:44:00,Positive classroom observation recorded.,Good classroom participation; Consistent academic effort
+162,STU0093,TCH008,BCSE301L,5,2026-05-04T10:09:00,Follow-up suggested.,Coming late to class
+163,STU0093,TCH006,BMAT101L,1,2024-05-04T12:40:00,Follow-up suggested.,Sleeping in class; Using phone in class
+164,STU0093,TCH008,BMAT202P,4,2025-11-04T12:21:00,Observed in several sessions.,Eating in class
+165,STU0093,TCH010,BCSE498J,8,2026-10-21T14:56:00,Please discuss this observation with the student.,Using phone during class tests; Always coming late
+166,STU0095,TCH010,BCSE309L,8,2026-09-27T11:50:00,,Consistently submitting assignments; Consistent academic effort
+167,STU0097,TCH005,BCSE331L,6,2026-10-02T11:29:00,Noted improvement this month.,Actively participating; Good classroom participation
+168,STU0098,TCH005,BCSE498J,8,2026-09-17T14:11:00,Observed in several sessions.,Using phone in class; Using phone during class tests
+169,STU0099,TCH010,BCSE399J,7,2026-09-03T08:54:00,Keep up the good work.,Actively participating; Consistently submitting assignments
+170,STU0099,TCH010,BCSE309P,8,2026-09-06T13:12:00,Positive classroom observation recorded.,Actively participating
+171,STU0099,TCH010,BCSE309P,8,2026-09-25T11:24:00,Keep up the good work.,Good classroom participation
+172,STU0100,TCH007,BCSE103E,2,2024-10-24T13:22:00,Observed in several sessions.,Sleeping in class; Using phone in class
+173,STU0100,TCH010,BCSE333L,7,2026-11-21T12:53:00,Follow-up suggested.,Needs improvement in class participation
+174,STU0100,TCH006,BCSE101E,1,2024-03-28T08:12:00,Please discuss this observation with the student.,Talking during class; Using phone during class tests

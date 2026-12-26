@@ -1,0 +1,20 @@
+
+PRAGMA foreign_keys=ON;
+CREATE TABLE students(student_id TEXT PRIMARY KEY,roll_number TEXT UNIQUE,full_name TEXT,email TEXT UNIQUE,branch TEXT,section TEXT,admission_year INTEGER,is_active INTEGER DEFAULT 1);
+CREATE TABLE teachers(teacher_id TEXT PRIMARY KEY,full_name TEXT,email TEXT UNIQUE,department TEXT,is_active INTEGER DEFAULT 1);
+CREATE TABLE users(user_id TEXT PRIMARY KEY,username TEXT UNIQUE,password_hash TEXT,role TEXT CHECK(role IN ('student','teacher','admin')),student_id TEXT UNIQUE REFERENCES students(student_id),teacher_id TEXT UNIQUE REFERENCES teachers(teacher_id),is_active INTEGER DEFAULT 1);
+CREATE TABLE semesters(semester_id INTEGER PRIMARY KEY,semester_name TEXT UNIQUE);
+CREATE TABLE subjects(subject_id TEXT PRIMARY KEY,subject_code TEXT,subject_name TEXT,semester_id INTEGER REFERENCES semesters(semester_id),credits INTEGER,UNIQUE(subject_code,semester_id));
+CREATE TABLE teaching_assignments(assignment_id INTEGER PRIMARY KEY,teacher_id TEXT REFERENCES teachers,subject_id TEXT REFERENCES subjects,section TEXT,academic_year TEXT);
+CREATE TABLE enrollments(enrollment_id INTEGER PRIMARY KEY,student_id TEXT REFERENCES students,subject_id TEXT REFERENCES subjects,UNIQUE(student_id,subject_id));
+CREATE TABLE attendance(attendance_id INTEGER PRIMARY KEY,student_id TEXT REFERENCES students,subject_id TEXT REFERENCES subjects,classes_held INTEGER,classes_attended INTEGER,attendance_date TEXT,UNIQUE(student_id,subject_id));
+CREATE TABLE assessment_components(component_id INTEGER PRIMARY KEY,subject_id TEXT REFERENCES subjects,component_name TEXT,component_type TEXT,max_marks REAL,display_order INTEGER,UNIQUE(subject_id,component_name));
+CREATE TABLE assessment_scores(score_id INTEGER PRIMARY KEY,student_id TEXT REFERENCES students,component_id INTEGER REFERENCES assessment_components,marks_obtained REAL,recorded_at TEXT DEFAULT CURRENT_TIMESTAMP,UNIQUE(student_id,component_id));
+CREATE TABLE subject_results(result_id INTEGER PRIMARY KEY,student_id TEXT REFERENCES students,subject_id TEXT REFERENCES subjects,semester_id INTEGER REFERENCES semesters,internal_total REAL,final_exam_marks REAL,total_marks REAL,grade TEXT,grade_point REAL,UNIQUE(student_id,subject_id));
+CREATE TABLE semester_results(id INTEGER PRIMARY KEY,student_id TEXT REFERENCES students,semester_id INTEGER REFERENCES semesters,sgpa REAL,cgpa REAL,credits_earned INTEGER,UNIQUE(student_id,semester_id));
+CREATE TABLE feedback_keywords(keyword_id INTEGER PRIMARY KEY,keyword TEXT UNIQUE,category TEXT,is_active INTEGER DEFAULT 1);
+CREATE TABLE teacher_feedback(feedback_id INTEGER PRIMARY KEY,student_id TEXT REFERENCES students,teacher_id TEXT REFERENCES teachers,subject_id TEXT REFERENCES subjects,semester_id INTEGER REFERENCES semesters,comment TEXT,created_at TEXT DEFAULT CURRENT_TIMESTAMP,status TEXT DEFAULT 'visible');
+CREATE TABLE feedback_items(id INTEGER PRIMARY KEY,feedback_id INTEGER REFERENCES teacher_feedback ON DELETE CASCADE,keyword_id INTEGER REFERENCES feedback_keywords,UNIQUE(feedback_id,keyword_id));
+CREATE TABLE audit_log(audit_id INTEGER PRIMARY KEY,actor_user_id TEXT REFERENCES users,action TEXT,entity_type TEXT,entity_id TEXT,details TEXT,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE INDEX idx_feedback_student ON teacher_feedback(student_id,created_at);
+CREATE INDEX idx_results_student ON subject_results(student_id,semester_id);
